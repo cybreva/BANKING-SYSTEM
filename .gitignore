@@ -1,5 +1,7 @@
-*vs code 
+*.vscode 
 *.txt
-BANK_SYSTEM
+BANK
 *.csv
 *.env
+
+
